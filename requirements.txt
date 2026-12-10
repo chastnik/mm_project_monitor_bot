@@ -2,7 +2,7 @@ mattermostdriver>=7.3.2
 requests>=2.34.2
 schedule>=1.2.2
 python-dotenv>=1.2.4
-cryptography>=50.0.2
+cryptography>=51.0.1
 jira>=3.10.5
 websockets>=17.2
 
